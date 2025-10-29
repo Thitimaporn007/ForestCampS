@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>กิจกรรมจับคู่: กิจกรรมมนุษย์–ผลกระทบต่อป่าต้นน้ำ 🌿</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>กิจกรรมจับคู่ 🔄<br>“กิจกรรมมนุษย์ – ผลกระทบต่อป่าต้นน้ำ”</h1>
+  
+  <div class="circle-button" onclick="location.href='index.html'">
+    <a>รีเซ็ตหน้า</a>
+  </div>
+
+  <div class="matching-game-container">
+    
+    <!-- คอลัมน์ลาก -->
+    <div class="drag-container" id="drag-column">
+      <div class="drag-item" id="item-1" draggable="true" data-match-id="1">
+        <p>การตัดไม้ทำลายป่า</p>
+      </div>
+      <div class="drag-item" id="item-2" draggable="true" data-match-id="2">
+        <p>การปลูกพืชเชิงเดี่ยวบนพื้นที่ลาดชัน</p>
+      </div>
+      <div class="drag-item" id="item-3" draggable="true" data-match-id="3">
+        <p>การสร้างถนนผ่านป่า</p>
+      </div>
+      <div class="drag-item" id="item-4" draggable="true" data-match-id="4">
+        <p>การเผาป่าเพื่อเตรียมพื้นที่เกษตร</p>
+      </div>
+      <div class="drag-item" id="item-5" draggable="true" data-match-id="5">
+        <p>การปลูกป่าทดแทนและดูแลพื้นที่ต้นน้ำ</p>
+      </div>
+    </div>
+
+    <!-- คอลัมน์วาง -->
+    <div class="drop-container" id="drop-column">
+      <div class="drop-slot" data-match-id="1">
+        <h3>หน้าดินถูกชะล้าง เกิดน้ำป่าไหลหลาก</h3>
+      </div>
+      <div class="drop-slot" data-match-id="2">
+        <h3>ระบบนิเวศเสื่อมโทรม ความหลากหลายลดลง</h3>
+      </div>
+      <div class="drop-slot" data-match-id="3">
+        <h3>แหล่งต้นน้ำถูกแบ่งแยก การดูดซับน้ำลดลง</h3>
+      </div>
+      <div class="drop-slot" data-match-id="4">
+        <h3>ควันและฝุ่นเพิ่ม ส่งผลต่อการก่อตัวของฝน</h3>
+      </div>
+      <div class="drop-slot" data-match-id="5">
+        <h3>เพิ่มความสามารถในการอุ้มน้ำของดินและลดการพังทลาย</h3>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
